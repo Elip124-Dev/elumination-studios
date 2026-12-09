@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elip124-dev.github.io/elumination-studios/sitemap.xml
