@@ -17,7 +17,8 @@ const translations = {
         p_ultra_hw: "RTX 2060 Super+ (60+ FPS)", p_ultra_vis: "Volumetric clouds, maximum shadow resolution & sample count",
         sec_gallery: "In-Game Screenshots", sec_roadmap: "Planned: Version 2.0.0",
         roadmap_desc: "Currently working on a massive rewrite to GLSL 430, bringing advanced graphic editing, TAA (Temporal Anti-Aliasing), CAS (Contrast Adaptive Sharpening), and ESR technology.",
-        btn_whatsapp: "Follow WhatsApp Channel for Dev Updates"
+        btn_whatsapp: "Follow WhatsApp Channel for Dev Updates",
+        footer_text: "© 2026 Elumination Studios (by Elip124). Not an official Minecraft product. We reserve the right to differences between the website presentation and the actual product."
     },
     es: {
         nav_features: "Características", nav_profiles: "Perfiles", nav_gallery: "Galería", nav_roadmap: "Actualización 2.0.0",
@@ -37,7 +38,8 @@ const translations = {
         p_ultra_hw: "RTX 2060 Super+ (60+ FPS)", p_ultra_vis: "Nubes volumétricas, máxima resolución de sombras y muestras",
         sec_gallery: "Capturas en el Juego", sec_roadmap: "Planeado: Versión 2.0.0",
         roadmap_desc: "Trabajando en una reescritura completa a GLSL 430, trayendo edición gráfica avanzada, TAA, CAS y tecnología ESR.",
-        btn_whatsapp: "Sigue el canal de WhatsApp para novedades"
+        btn_whatsapp: "Sigue el canal de WhatsApp para novedades",
+        footer_text: "© 2026 Elumination Studios (by Elip124). Not an official Minecraft product. We reserve the right to differences between the website presentation and the actual product."
     },
     sk: {
         nav_features: "Funkcie", nav_profiles: "Profily", nav_gallery: "Galéria", nav_roadmap: "Update 2.0.0",
@@ -57,7 +59,8 @@ const translations = {
         p_ultra_hw: "RTX 2060 Super+ (60+ FPS)", p_ultra_vis: "Volumetrické oblaky, maximálne rozlíšenie tieňov a počet samples",
         sec_gallery: "Screenshoty z hry", sec_roadmap: "Plánované: Verzia 2.0.0",
         roadmap_desc: "Aktuálne pracujem na prepísaní do GLSL 430, čo prinesie pokročilé grafické úpravy, TAA, CAS a technológiu ESR.",
-        btn_whatsapp: "Sleduj WhatsApp kanál pre novinky z vývoja"
+        btn_whatsapp: "Sleduj WhatsApp kanál pre novinky z vývoja",
+        footer_text: "© 2026 Elumination Studios (by Elip124). Not an official Minecraft product. We reserve the right to differences between the website presentation and the actual product."
     },
     cs: {
         nav_features: "Funkce", nav_profiles: "Profily", nav_gallery: "Galerie", nav_roadmap: "Update 2.0.0",
@@ -77,7 +80,8 @@ const translations = {
         p_ultra_hw: "RTX 2060 Super+ (60+ FPS)", p_ultra_vis: "Volumetrické mraky, maximální rozlišení stínů a počet samples",
         sec_gallery: "Screenshoty ze hry", sec_roadmap: "Plánováno: Verze 2.0.0",
         roadmap_desc: "Aktuálně pracuji na přepsání do GLSL 430, což přinese pokročilé grafické úpravy, TAA, CAS a technologii ESR.",
-        btn_whatsapp: "Sleduj WhatsApp kanál pro novinky z vývoje"
+        btn_whatsapp: "Sleduj WhatsApp kanál pro novinky z vývoje",
+        footer_text: "© 2026 Elumination Studios (by Elip124). Not an official Minecraft product. We reserve the right to differences between the website presentation and the actual product."
     }
 };
 
