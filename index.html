@@ -1,1 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elumination Shader | Elumination Studios</title>
+    <meta name="description" content="Elumination Shader is an every-end, cinematic and realistic Minecraft shaderpack with ACES tonemapping, volumetric clouds, and presets from Potato to Ultra.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ELUMINATION <span>STUDIOS</span></div>
+        <div class="nav-right">
+            <a href="#features" data-i18n="nav_features">Features</a>
+            <a href="#profiles" data-i18n="nav_profiles">Profiles</a>
+            <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
+            <a href="#roadmap" data-i18n="nav_roadmap">2.0.0 Update</a>
+            <div class="lang-switch">
+                <button onclick="setLang('en')" class="active" id="btn-en">EN</button>
+                <button onclick="setLang('es')" id="btn-es">ES</button>
+                <button onclick="setLang('sk')" id="btn-sk">SK</button>
+                <button onclick="setLang('cs')" id="btn-cs">CS</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">Minecraft 1.21.x • Iris Shaders</span>
+            <h1>Elumination Shader</h1>
+            <p class="tagline" data-i18n="hero_tagline">Illuminate every frame. An every-end, cinematic and realistic shaderpack with ACES tonemapping.</p>
+            
+            <div class="cta-buttons">
+                <a href="https://modrinth.com/shader/elumination-shader" target="_blank" class="btn btn-modrinth" data-i18n="btn_modrinth">Download on Modrinth</a>
+                <a href="https://www.curseforge.com/minecraft/shaders/elumination-shader" target="_blank" class="btn btn-curseforge" data-i18n="btn_curseforge">Download on CurseForge</a>
+                <a href="https://m.youtube.com/@EluminationStudios" target="_blank" class="btn btn-youtube" data-i18n="btn_youtube">YouTube Channel</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="container">
+        <h2 data-i18n="sec_features">Signature Look & Features</h2>
+        <div class="grid-3">
+            <div class="card">
+                <h3 data-i18n="f1_title">ACES & Atmosphere</h3>
+                <p data-i18n="f1_desc">Warm sunlight, bluish moonlight, intentional soft cinematic haze, and subtle chromatic aberration on screen edges.</p>
+            </div>
+            <div class="card">
+                <h3 data-i18n="f2_title">Volumetric & Reflections</h3>
+                <p data-i18n="f2_desc">Realistic volumetric clouds, SSR water reflections, soft shadows, and dynamic handlight.</p>
+            </div>
+            <div class="card">
+                <h3 data-i18n="f3_title">Distant Horizons</h3>
+                <p data-i18n="f3_desc">Full Distant Horizons mod support for massive render distances without sacrificing cinematic quality.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="profiles" class="container">
+        <h2 data-i18n="sec_profiles">Performance Profiles</h2>
+        <p class="subtitle" data-i18n="profiles_sub">Switch easily using the Profile button in Iris Shader Settings (from Potato to Ultra).</p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th data-i18n="th_profile">Profile</th>
+                        <th data-i18n="th_target">Target Hardware</th>
+                        <th data-i18n="th_visuals">Visual Features</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Potato</strong></td>
+                        <td data-i18n="p_potato_hw">Integrated GPUs / Low-end laptops</td>
+                        <td data-i18n="p_potato_vis">Basic ACES colors, maximum FPS boost</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Low</strong></td>
+                        <td data-i18n="p_low_hw">Entry-level GPUs</td>
+                        <td data-i18n="p_low_vis">Light shadows, basic water reflections</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Medium</strong></td>
+                        <td data-i18n="p_med_hw">Mid-range GPUs (GTX 1650 / RTX 3050)</td>
+                        <td data-i18n="p_med_vis">Soft shadows, volumetric clouds, SSR water</td>
+                    </tr>
+                    <tr>
+                        <td><strong>High</strong></td>
+                        <td data-i18n="p_high_hw">Gaming PCs (RTX 3060 / RX 6700)</td>
+                        <td data-i18n="p_high_vis">High-res clouds, detailed shadows & reflections</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Very High</strong></td>
+                        <td data-i18n="p_vhigh_hw">Enthusiast GPUs (RTX 4070+)</td>
+                        <td data-i18n="p_vhigh_vis">Near-max ray samples, crisp lighting</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ultra</strong></td>
+                        <td data-i18n="p_ultra_hw">High-end Flagships / Screenshots</td>
+                        <td data-i18n="p_ultra_vis">Maximum quality, ultra-dense volumetrics</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="gallery" class="container">
+        <h2 data-i18n="sec_gallery">In-Game Screenshots</h2>
+        <div class="gallery-grid">
+            <img src="images/screen1.webp" alt="Elumination Shader Screenshot 1" onclick="openLightbox(this.src)">
+            <img src="images/screen2.webp" alt="Elumination Shader Screenshot 2" onclick="openLightbox(this.src)">
+            <img src="images/screen3.webp" alt="Elumination Shader Screenshot 3" onclick="openLightbox(this.src)">
+        </div>
+    </section>
+
+    <section id="roadmap" class="container">
+        <div class="roadmap-box">
+            <span class="badge">In Development</span>
+            <h2 data-i18n="sec_roadmap">Planned: Version 2.0.0</h2>
+            <p data-i18n="roadmap_desc">Currently working on a massive rewrite to <strong>GLSL 430</strong>, bringing advanced graphic editing, <strong>TAA</strong> (Temporal Anti-Aliasing), <strong>CAS</strong> (Contrast Adaptive Sharpening), and <strong>ESR</strong> technology.</p>
+            <div class="extra-links">
+                <a href="https://whatsapp.com/channel/0029Vb9F1FP0QeacR9Ofb60X" target="_blank" class="btn-outline" data-i18n="btn_whatsapp">Follow WhatsApp Channel for Dev Updates</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Elumination Studios (by Elip124). Not an official Minecraft product.</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <img id="lightbox-img" src="" alt="Full view">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
 
