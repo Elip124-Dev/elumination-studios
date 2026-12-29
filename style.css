@@ -20,10 +20,6 @@ body { background: var(--bg); color: var(--text); line-height: 1.6; scroll-behav
 .nav-right a { color: var(--muted); text-decoration: none; font-size: 0.95rem; transition: 0.2s; }
 .nav-right a:hover { color: var(--text); }
 
-.lang-switch { display: flex; gap: 4px; background: var(--card); padding: 4px; border-radius: 6px; }
-.lang-switch button { background: transparent; border: none; color: var(--muted); padding: 4px 8px; cursor: pointer; border-radius: 4px; font-weight: 600; font-size: 0.8rem; }
-.lang-switch button.active { background: var(--accent); color: #000; }
-
 /* Hero */
 .hero { min-height: 70vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 4rem 5%; background: radial-gradient(circle at top, #1f2636 0%, var(--bg) 70%); }
 .hero-content { max-width: 800px; }
@@ -38,6 +34,7 @@ body { background: var(--bg); color: var(--text); line-height: 1.6; scroll-behav
 .btn-modrinth { background: var(--modrinth); color: #051b0e; }
 .btn-curseforge { background: var(--curseforge); color: #fff; }
 .btn-youtube { background: var(--youtube); color: #fff; }
+.extra-links { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
 .btn-outline { border: 1px solid var(--accent); color: var(--accent); padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; display: inline-block; margin-top: 1rem; }
 .btn-outline:hover { background: var(--accent); color: #000; }
 
@@ -50,14 +47,6 @@ h2 { font-size: 2rem; margin-bottom: 1.5rem; text-align: center; }
 .card { background: var(--card); padding: 2rem; border-radius: 12px; border: 1px solid #1f2430; }
 .card h3 { color: var(--accent); margin-bottom: 0.8rem; }
 .card p { color: var(--muted); }
-
-/* Table */
-.table-wrapper { overflow-x: auto; background: var(--card); border-radius: 12px; border: 1px solid #1f2430; }
-table { width: 100%; border-collapse: collapse; text-align: left; }
-th, td { padding: 1rem 1.5rem; border-bottom: 1px solid #1f2430; }
-th { background: #181d27; color: var(--accent); }
-td { color: var(--muted); }
-td strong { color: var(--text); }
 
 /* Gallery */
 .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
@@ -73,4 +62,3 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.9r
 /* Lightbox */
 .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.9); justify-content: center; align-items: center; z-index: 999; padding: 2rem; }
 .lightbox img { max-width: 95%; max-height: 90vh; border-radius: 8px; }
-
